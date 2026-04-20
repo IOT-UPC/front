@@ -1,0 +1,66 @@
+/* Container for the entire form */
+.form-container {
+  background-color: #091133;
+  padding: 1.25rem; /* Use rem for better scalability */
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 0 auto; /* Center the form horizontally */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add a slight shadow for depth */
+}
+
+/* Styling for form fields */
+mat-form-field {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+/* Error message styling */
+mat-error {
+  color: red;
+  font-size: 0.75rem; /* Use rem for consistency */
+  margin-top: -0.5rem;
+}
+
+/* General button styling */
+button {
+  width: 100%; /* Full width button */
+  padding: 0.75rem 1rem; /* Padding for comfortable clicking */
+  font-size: 0.875rem; /* Adjust font size */
+  height: 44px; /* Set a fixed height for consistency */
+  margin: 1rem 0; /* Add margin above and below the button */
+  display: block;
+  text-align: center;
+  border: none;
+  border-radius: 4px; /* Optional: rounded corners */
+}
+
+/* Specific styles for raised button */
+button.mat-raised-button {
+  background-color: #3f51b5; /* Primary color */
+  color: white; /* White text */
+}
+
+/* Button hover effect */
+button.mat-raised-button:hover {
+  background-color: #303f9f; /* Darker blue on hover */
+}
+
+/* Override button styling for a specific button class */
+.button {
+  width: 100px; /* Set a specific width for the button */
+  background-color: #ff6f61; /* Set button to a bright coral color */
+}
+
+/* Media query for small screens */
+@media (max-width: 600px) {
+  .form-container {
+    max-width: 100%; /* Allow form to take full width on smaller screens */
+    padding: 1rem;
+  }
+
+  button {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+  }
+}

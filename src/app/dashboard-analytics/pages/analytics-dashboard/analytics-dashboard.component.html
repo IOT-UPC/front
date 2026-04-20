@@ -1,0 +1,12 @@
+<div class="dashboard-container">
+  <h1>Patient Analytics Dashboard</h1>
+  
+  <app-mood-calendar [patientId]="patientId ? +patientId : 0"></app-mood-calendar>
+  
+  <app-biological-weekly-chart [patientId]="patientId ? +patientId : 0"></app-biological-weekly-chart>
+  
+  <app-mood-list></app-mood-list>
+
+  <app-biological-list></app-biological-list>
+</div>
+

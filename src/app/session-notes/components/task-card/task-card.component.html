@@ -1,0 +1,32 @@
+<div class="task-card">
+  <div class = "data-panel">
+    <h3>{{ this.task.title }}</h3>
+    <p>{{ "pages.appointments.tasks.data.description" | translate }}: {{ this.task.description }}</p>
+    <p>
+      <strong>Status:</strong> 
+      <span *ngIf="this.task.status === 0" style="color: orange;">Not Completed</span>
+      <span *ngIf="this.task.status === 1" style="color: green;">✓ Completed</span>
+    </p>
+
+    <div *ngIf="(role$ | async) === 'ROLE_PROFESSIONAL'">
+      <mat-icon *ngIf="this.task.status === 0" alt="Status 0 Image" style="color: orange;">check_circle_outlined</mat-icon>
+      <mat-icon *ngIf="this.task.status === 1" alt="Status 1 Image" style="color: green;">check_circle</mat-icon>
+      <mat-card-actions>
+        <button mat-button color="warn" (click)="deleteThisCard(this.task.id)">{{ "pages.appointments.tasks.data.delete-button" | translate }}</button>
+        <button mat-button color="primary" (click)="openEditModal(this.task)">Edit Task</button>
+      </mat-card-actions>
+    </div>
+    <div *ngIf="(role$ | async) === 'ROLE_PATIENT'">
+      <mat-card-actions>
+        <button mat-raised-button 
+                [color]="task.status === 1 ? 'primary' : 'accent'" 
+                (click)="toggleStatus()">
+          <mat-icon>{{ task.status === 1 ? 'check_circle' : 'check_circle_outline' }}</mat-icon>
+          {{ task.status === 1 ? 'Mark as Incomplete' : 'Mark as Complete' }}
+        </button>
+      </mat-card-actions>
+    </div>
+
+  </div>
+
+</div>

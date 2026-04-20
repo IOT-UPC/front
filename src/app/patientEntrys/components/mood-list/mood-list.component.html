@@ -1,0 +1,12 @@
+<div class="mood-list">
+  <div class="container">
+    <h2 class="subtitle">{{ "pages.mood-state.description" | translate }}</h2>
+    <div class="images">
+      <div *ngFor="let moodState of moodStates" class="mood-image-item">
+        <span>{{moodState.status}}</span>
+        <div class="mood-info">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

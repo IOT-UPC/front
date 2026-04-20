@@ -1,0 +1,38 @@
+
+<div class = "task-page">
+  <div class = "task-panel">
+    
+    <app-task-progress-chart [patientId]="patientId" *ngIf="patientId"></app-task-progress-chart>
+
+    <mat-card class="progress-card" *ngIf="patientId">
+      <mat-card-header>
+        <mat-card-title>Task Completion Progress</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <div class="progress-stats">
+          <div class="stat">
+            <span class="stat-value">{{ completedTasks.length }}</span>
+            <span class="stat-label">Completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">{{ pendingTasks.length }}</span>
+            <span class="stat-label">Pending</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">{{ completionRate.toFixed(0) }}%</span>
+            <span class="stat-label">Completion Rate</span>
+          </div>
+        </div>
+        <mat-progress-bar mode="determinate" [value]="completionRate"></mat-progress-bar>
+      </mat-card-content>
+    </mat-card>
+
+    <app-task-form (taskCreated)="onTaskCreated($event)"></app-task-form>
+    <app-task-list>
+    </app-task-list>
+
+
+  </div>
+
+
+</div>

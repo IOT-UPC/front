@@ -1,0 +1,332 @@
+{
+  "toolbar": {
+    "home": "Home",
+    "login": "Login",
+    "patient-management": "Patient Management",
+    "appointments": "Appointments",
+    "mood-state": "Mood State",
+    "biological-functions": "Biological Functions",
+    "dashboard-analytics": "My Progress",
+    "prescription": "Prescription",
+    "clinical-history": "Clinical history",
+    "profile": "Profile",
+    "logout": "Logout",
+    "Tasks": "Tasks"
+  },
+  "pages": {
+    "home": {
+      "title": "Welcome to PsyMed",
+      "subtitle": "Your mental health companion",
+      "description": "The app is a tool designed for mental health professionals that facilitates appointment management, data recording and tracking of their patients clinical history. With an intuitive system, it allows you to organize all relevant information in one place, improving efficiency and ensuring personalized and safe care."
+    },
+    "login": {
+      "medic": {
+        "description": "If you are a mental health professional and wish to manage your patients and access your tools, select this option."
+      },
+      "patient": {
+        "description": "If you are a patient and want to review your medical history, communicate with your doctor, or schedule an appointment, select this option."
+      },
+      "button": "Select"
+    },
+    "patient-management": {
+      "title": "Patients list",
+      "actions": {
+        "add-medication": {
+          "title": "Medication",
+          "medication-name": "Medication name",
+          "description": "Description",
+          "interval": "Interval",
+          "quantity": "Quantity",
+          "start-date": "Start Date",
+          "end-date": "End date",
+          "save-button": "Save"
+        },
+        "dashboard-analytics": {
+          "filter": {
+            "title": "Filters",
+            "year": "Year",
+            "month": "Month",
+            "button": "Filter"
+          },
+          "bar-chart": {
+            "title": "Biological Functions Average Statistics",
+            "month-average": "Month average"
+          },
+          "pie-chart": {
+            "title": "Total number of moods"
+          }
+        },
+        "appointment": {
+          "title": "Appointment Calendar",
+          "input": {
+            "appointment-date": "Appointment Date",
+            "appointment-time": "Appointment time",
+            "session-time": "Session Time (hours)",
+            "add-button": "Add"
+          },
+          "data": {
+            "patient": "Patient",
+            "therapy": "Therapy",
+            "notes": "Notes",
+            "tasks": "Tasks"
+          },
+          "error": {
+            "appointment-date-required": "Appointment date is required",
+            "session-time-required": "Session Time is required and must be at least 1 hour"
+          }
+        },
+        "clinical-history":{
+          "main": {
+            "title": "Clinical history",
+            "form": {
+              "patient-name": "Patient Name",
+              "background": "Background",
+              "consultation-reason": "Consultation reason",
+              "symptoms": "Symptoms",
+              "created-at": "Created at",
+              "buttons": {
+                "edit": "Edit",
+                "diagnostic": "Diagnostic"
+              }
+            }
+          },
+          "diagnostic": {
+            "title": "Diagnostic information",
+            "description": "Description",
+            "form": {
+              "name": "Name",
+              "description": "Description",
+              "created-at": "Created at",
+              "updated-at": "Updated at",
+              "update-button": "Update"
+            }
+          },
+          "edit": {
+            "title": "Clinical history",
+            "description": "Description",
+            "form": {
+              "background": "Background",
+              "consultation-reason": "Consultation reason",
+              "symptoms": "Symptoms",
+              "date": "Date",
+              "save-button": "Save"
+            }
+          }
+        }
+      }
+    },
+    "appointments":{
+      "title": "Appointment Calendar",
+      "data": {
+        "patient": "Patient:",
+        "therapy": "Therapy",
+        "notes": "Notes",
+        "tasks": "Tasks"
+      },
+      "tasks": {
+        "title": "Tasks",
+        "form": {
+          "form-title": "New task",
+          "title": "Title",
+          "description": "Description",
+          "button": "Create task",
+          "error": {
+            "title-required": "Title is required",
+            "description-required": "Description is required"
+          }
+        },
+        "data": {
+          "description": "Description",
+          "created-at": "Created at",
+          "updated-at": "Updated at",
+          "toggle-status": "Toggle status",
+          "delete-button": "Delete task"
+        }
+      },
+      "note": {
+        "form": {
+          "form-title": "New note",
+          "title": "Title",
+          "description": "Description",
+          "button": "Save",
+          "dialog": {
+            "button": "Delete note",
+            "message": "Would you like to delete this note?",
+            "yes": "Yes",
+            "no": "No"
+          }
+        },
+        "data": {
+          "description": "Description",
+          "date": "Date",
+          "button": "DELETE"
+        }
+      }
+    },
+    "clinical-history": {
+      "title": "Clinical history",
+      "description": "Description",
+      "form": {
+        "background": "Background",
+        "consultation-reason": "Consultation reason",
+        "symptoms": "Symptoms",
+        "date": "Date"
+      }
+    },
+    "profile": {
+      "title": "Personal information",
+      "dni": "DNI",
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "birthday": "Birthday",
+      "edit-button": "Edit",
+      "input": {
+        "image": {
+          "preview": "Profile image preview",
+          "upload-message": "Click to upload"
+        },
+        "first-name": "First name",
+        "last-name": "Last name",
+        "email": "Email",
+        "password": "Password",
+        "phone": "Phone",
+        "address": "Address",
+        "dni": "DNI",
+        "birthday": "Birthday",
+        "description": "Description",
+        "save-button": "Save changes",
+        "error": {
+          "first-name-required": "First name is required",
+          "last-name-required": "Last name is required",
+          "email-required": "A valid email is required",
+          "password-required": "Password is required",
+          "dni-required": "DNI is required",
+          "birthday-required": "Birthday is required"
+        }
+      }
+    },
+    "mood-state": {
+      "title": "Mood form",
+      "description": "Select your mood",
+      "error": {
+        "already-mood-recorded": "You already have a mood recorded for today.",
+        "unavailable-patient-id": "Patient ID unavailable"
+      },
+      "success": {
+        "mood-recorded": "Your mood has been successfully recorded."
+      }
+    },
+    "biological-functions": {
+      "form-data": {
+        "hunger": "Hunger",
+        "hydration": "Hydration",
+        "sleep": "Sleep",
+        "energy": "Energy",
+        "created-at": "Created at",
+        "updated-at": "Updated at"
+      },
+      "button": "Submit",
+      "success": {
+        "creation-success": "Biological functions added successfully!"
+      },
+      "error": {
+        "unavailable-patient-id": "Patient ID unavailable",
+        "creation-failed": "You have already added a biological functions entry for today."
+      }
+    },
+    "prescription":{
+      "description": "Description",
+      "quantity": "Quantity",
+      "start-date": "Start date",
+      "end-date": "End date",
+      "interval": "Interval"
+    }
+  },
+  "sign-up": {
+    "title": "Welcome",
+    "username": "Username",
+    "password": "Password",
+    "placeholder": {
+      "username": "Enter your username",
+      "password": "Enter your password"
+    },
+    "error": {
+      "usernameRequired": "Username is required",
+      "passwordRequired": "Password is required"
+    },
+    "button": "Login",
+    "signup": "Don't have an account yet?",
+    "signIn": "Sign In",
+    "forgotPassword": "Forgot your password?",
+    "alert": {
+      "roleMismatch": "Role mismatch detected. You signed up as {{storedRole}}, but this account belongs to {{accountRole}}. Please use the correct account.",
+      "signInFailed": "Account does not exist or invalid credentials. Please try again."
+    },
+    "register": "Don't have an account? Register"
+  },
+  "forgot-password": {
+    "title": "Forgot Password",
+    "username": "Username",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "placeholder": {
+      "username": "Enter your username",
+      "newPassword": "Enter your new password",
+      "confirmPassword": "Confirm your new password"
+    },
+    "error": {
+      "usernameRequired": "Username is required",
+      "passwordRequired": "Password is required",
+      "confirmPasswordRequired": "Confirm password is required",
+      "passwordMismatch": "Passwords do not match"
+    },
+    "button": "Reset Password",
+    "backToSignUp": "Back to Sign Up",
+    "alert": {
+      "success": "Password successfully updated. Please log in.",
+      "failure": "Failed to reset password. Please try again."
+    }
+  },
+  "register": {
+    "title": "Register",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "street": "Street",
+    "city": "City",
+    "country": "Country",
+    "email": "Email",
+    "username": "Username",
+    "password": "Password",
+    "placeholder": {
+      "firstName": "Enter your first name",
+      "lastName": "Enter your last name",
+      "street": "Enter your street",
+      "city": "Enter your city",
+      "country": "Enter your country",
+      "email": "Enter your email",
+      "username": "Enter your username",
+      "password": "Enter your password"
+    },
+    "error": {
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "streetRequired": "Street is required",
+      "cityRequired": "City is required",
+      "countryRequired": "Country is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email",
+      "usernameRequired": "Username is required",
+      "passwordRequired": "Password is required"
+    },
+    "button": "Register",
+    "forgotPassword": "Forgot your password?",
+    "backToLogin": "Back to Login",
+    "alert": {
+      "invalidEmail": "Please enter a valid email address in the format: text@text",
+      "shortPassword": "The password must be at least 8 characters long.",
+      "duplicateAccount": "The email or username is already in use. Please try another.",
+      "registerFailed": "Registration failed. Please try again."
+    }
+  }
+}

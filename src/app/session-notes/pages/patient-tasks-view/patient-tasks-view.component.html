@@ -1,0 +1,95 @@
+<div class="tasks-container">
+  <h1>My Tasks</h1>
+
+  <app-task-progress-chart [patientId]="patientId"></app-task-progress-chart>
+
+  <mat-card class="progress-card">
+    <mat-card-header>
+      <mat-card-title>Task Completion Progress</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="progress-stats">
+        <div class="stat">
+          <span class="stat-value">{{ completedTasks.length }}</span>
+          <span class="stat-label">Completed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">{{ pendingTasks.length }}</span>
+          <span class="stat-label">Pending</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">{{ completionRate.toFixed(0) }}%</span>
+          <span class="stat-label">Completion Rate</span>
+        </div>
+      </div>
+      <mat-progress-bar mode="determinate" [value]="completionRate"></mat-progress-bar>
+    </mat-card-content>
+  </mat-card>
+
+  <div class="tasks-section">
+    <h2>Pending Tasks</h2>
+    <div class="tasks-grid" *ngIf="pendingTasks.length > 0; else noPending">
+      <mat-card *ngFor="let task of pendingTasks" class="task-card pending">
+        <mat-card-header>
+          <mat-card-title>
+            <mat-icon>assignment</mat-icon>
+            {{ task.title }}
+          </mat-card-title>
+          <mat-chip class="status-chip pending-chip">Pending</mat-chip>
+        </mat-card-header>
+        <mat-card-content>
+          <p class="task-description">{{ task.description }}</p>
+          <div class="task-meta">
+            <span class="date">
+              <mat-icon>calendar_today</mat-icon>
+              Created: {{ formatDate(task.createdAt) }}
+            </span>
+          </div>
+        </mat-card-content>
+        <mat-card-actions>
+          <button mat-raised-button color="primary" (click)="markAsComplete(task)">
+            <mat-icon>check_circle</mat-icon>
+            Mark as Complete
+          </button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+    <ng-template #noPending>
+      <p class="empty-message">No pending tasks. Great job!</p>
+    </ng-template>
+  </div>
+
+  <div class="tasks-section">
+    <h2>Completed Tasks</h2>
+    <div class="tasks-grid" *ngIf="completedTasks.length > 0; else noCompleted">
+      <mat-card *ngFor="let task of completedTasks" class="task-card completed">
+        <mat-card-header>
+          <mat-card-title>
+            <mat-icon>check_circle</mat-icon>
+            {{ task.title }}
+          </mat-card-title>
+          <mat-chip class="status-chip completed-chip">Completed</mat-chip>
+        </mat-card-header>
+        <mat-card-content>
+          <p class="task-description">{{ task.description }}</p>
+          <div class="task-meta">
+            <span class="date">
+              <mat-icon>calendar_today</mat-icon>
+              Created: {{ formatDate(task.createdAt) }}
+            </span>
+          </div>
+        </mat-card-content>
+        <mat-card-actions>
+          <button mat-raised-button color="warn" (click)="markAsIncomplete(task)">
+            <mat-icon>undo</mat-icon>
+            Mark as Incomplete
+          </button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+    <ng-template #noCompleted>
+      <p class="empty-message">No completed tasks yet.</p>
+    </ng-template>
+  </div>
+</div>
+

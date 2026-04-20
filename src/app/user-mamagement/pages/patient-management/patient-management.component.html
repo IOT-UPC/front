@@ -1,0 +1,8 @@
+<app-patient-list
+  [patients]="(patients$ | async) ?? []"
+  (patientSelected)="onFeatureSelected($event)">
+</app-patient-list>
+
+<div class="button-container">
+  <button class="add-patient-btn" (click)="openForm()">Add Patient Profile</button>
+</div>

@@ -1,0 +1,24 @@
+<div class="card-container">
+  <!-- Card for mental health professionals -->
+  <!-- Card for mental health professionals -->
+  <mat-card>
+    <p>{{"pages.login.medic.description" | translate}}</p>
+    <mat-card-content>
+      <!-- Button to select professional role -->
+      <button (click)="sendProfileDataToStore('ROLE_PROFESSIONAL')">
+        <h3>{{"pages.login.button" | translate }}</h3> <!-- Button text -->
+      </button>
+    </mat-card-content>
+  </mat-card>
+
+  <!-- Card for patients -->
+  <mat-card>
+    <p>{{"pages.login.patient.description" | translate}}</p>
+    <mat-card-content>
+      <!-- Button to select patient role -->
+      <button (click)="sendProfileDataToStore('ROLE_PATIENT')">
+        <h3>{{"pages.login.button" | translate }}</h3> <!-- Button text -->
+      </button>
+    </mat-card-content>
+  </mat-card>
+</div>

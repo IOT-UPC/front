@@ -1,0 +1,35 @@
+<div class="appointment-list">
+  <div class="header">
+    <h2>{{ "pages.patient-management.actions.appointment.title" | translate }}</h2>
+  </div>
+  <div class="card-container">
+    <div *ngFor="let session of dataSource.data" class="session-card">
+      <div class="appointment-details">
+        <p class="date">{{ session.appointmentDate | date: 'fullDate' }}</p>
+        <p class="time">
+          {{ session.appointmentDate | date: 'shortTime' }} -
+          {{ calculateEndTime(session.appointmentDate, session.sessionTime) }}
+        </p>
+      </div>
+      <div class="professional-details">
+        <p *ngIf="userRole === 'ROLE_PATIENT'">
+          <strong>{{ "pages.appointments.data.patient"  | translate }}</strong> {{ entityName }}
+        </p>
+        <p>{{ "pages.patient-management.actions.appointment.data.therapy" | translate }}</p>
+      </div>
+      <div class="action-buttons" *ngIf="userRole === 'ROLE_PROFESSIONAL'">
+        <button mat-raised-button color="primary" (click)="navigateToNotes(session)">
+          {{ "pages.patient-management.actions.appointment.data.notes" | translate }}
+        </button>
+        <button mat-raised-button color="accent" (click)="navigateToTasks(session)">
+          {{ "pages.patient-management.actions.appointment.data.tasks" | translate }}
+        </button>
+      </div>
+      <div class="action-buttons" *ngIf="userRole === 'ROLE_PATIENT'">
+        <button mat-raised-button color="accent" (click)="navigateToTasks(session)">
+          {{ "pages.patient-management.actions.appointment.data.tasks" | translate }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

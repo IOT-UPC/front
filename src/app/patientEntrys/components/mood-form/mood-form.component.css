@@ -1,0 +1,57 @@
+/* src/app/patientEntrys/components/mood-form/mood-form.component.css */
+
+.mood-form {
+  text-align: center;
+}
+
+.title {
+  background-color: #f0f0f0;
+  padding: 10px;
+}
+
+.container {
+  margin: 20px 0;
+}
+
+.subtitle {
+  margin-bottom: 10px;
+}
+
+/* Image Container Styling */
+.images {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* Allows images to wrap on smaller screens */
+  gap: 10px; /* Space between images */
+}
+
+/* Individual Image Styling */
+.images img {
+  margin: 0 10px;
+  cursor: pointer;
+  width: 100px; /* Default width for desktop */
+  height: auto; /* Maintain image aspect ratio */
+  transition: transform 0.3s ease; /* Smooth transition on hover */
+  border-radius: 8px; /* Optional rounded corners */
+}
+
+/* Hover effect for images */
+.images img:hover {
+  transform: scale(1.1); /* Slightly enlarge image on hover */
+}
+
+/* Responsive adjustments */
+
+/* Medium screens (tablets, 768px and below) */
+@media (max-width: 768px) {
+  .images img {
+    width: 80px; /* Reduce image size on tablets */
+  }
+}
+
+/* Small screens (mobile, 480px and below) */
+@media (max-width: 480px) {
+  .images img {
+    width: 60px; /* Further reduce image size on mobile */
+  }
+}

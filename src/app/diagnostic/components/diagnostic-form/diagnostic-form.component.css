@@ -1,0 +1,100 @@
+/* Container for centering content in the panel */
+.panel {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 1rem; /* Add padding to prevent overflow on small screens */
+  box-sizing: border-box;
+}
+
+/* Main diagnostic card styling */
+.diagnostic-card {
+  background-color: #c2f2ed;
+  border-radius: 0.25em;
+  padding: 1.25em;
+  width: 100%;
+  max-width: 600px; /* Set max width to prevent stretching */
+  box-sizing: border-box;
+}
+
+/* Panel card styling with text-wrapping properties */
+.panel-card {
+  background-color: #26c4b6;
+  border-radius: 0.25em;
+  padding: 0.25em;
+  margin-bottom: 1em;
+  font-size: 1.5rem; /* Scalable font size */
+  text-align: center;
+  word-wrap: break-word; /* Allow long words to break */
+  overflow-wrap: break-word; /* Break long words at container edge */
+  white-space: normal; /* Enable text wrapping */
+}
+
+/* Sub-panel card styling with text-wrapping properties */
+.sub-panel-card {
+  background-color: #1d9e91;
+  border-radius: 0.25em;
+  padding: 0.4em;
+  margin: 0.5em;
+  font-size: 1rem; /* Base font size */
+  word-wrap: break-word; /* Allow long words to break */
+  overflow-wrap: break-word; /* Break long words at container edge */
+  white-space: normal; /* Enable text wrapping */
+}
+
+/* Plain editable text fields */
+.plain-editable-text {
+  background-color: transparent;
+  border-color: transparent;
+  color: white;
+  width: 100%; /* Full width on smaller screens */
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* Responsive styling for medium screens */
+@media (max-width: 768px) {
+  .diagnostic-card {
+    padding: 1rem;
+    max-width: 90%; /* Adjust width for medium screens */
+  }
+
+  .panel-card {
+    font-size: 1.25rem; /* Adjust font size for medium screens */
+  }
+
+  .sub-panel-card {
+    padding: 0.3em;
+    font-size: 0.9rem; /* Smaller font size for readability */
+  }
+
+  .plain-editable-text {
+    font-size: 0.9rem;
+  }
+}
+
+/* Responsive styling for small screens */
+@media (max-width: 480px) {
+  .diagnostic-card {
+    padding: 0.75rem;
+    max-width: 100%; /* Full width for very small screens */
+  }
+
+  .panel-card {
+    font-size: 1.1rem; /* Further reduce font size */
+    padding: 0.5em;
+  }
+
+  .sub-panel-card {
+    padding: 0.25em;
+    margin: 0.25em;
+    font-size: 0.85rem; /* Smaller font size */
+  }
+
+  .plain-editable-text {
+    font-size: 0.85rem;
+    padding: 0.4em; /* Reduce padding in inputs */
+  }
+}

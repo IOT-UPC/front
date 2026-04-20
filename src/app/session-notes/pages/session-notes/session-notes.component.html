@@ -1,0 +1,27 @@
+
+
+<div class = "note-page">
+  <div class = "note-panel">
+    <!-- Only show the form if no note exists -->
+    <app-note-form *ngIf="!hasNote" 
+                   (noteAdded)="onNoteAdded($event)"
+                   [sessionId]="sessionId"
+                   [patientId]="patientId"
+    />
+    
+    <!-- Show message if note already exists -->
+    <div *ngIf="hasNote" class="info-message" style="padding: 1rem; margin-bottom: 1rem; background-color: #e3f2fd; border-left: 4px solid #2196f3; color: #1976d2;">
+      <strong>Note:</strong> This session already has a note. Each session can only have one note.
+    </div>
+    
+    <div>
+      <app-note-list [sessionNotes]="sessionNotes"
+                     (deleteNoteRequested)="deleteSessionNoteById($event)"
+                     (editNoteRequested)="editSessionNote($event)"
+      />
+    </div>
+
+  </div>
+
+</div>
+

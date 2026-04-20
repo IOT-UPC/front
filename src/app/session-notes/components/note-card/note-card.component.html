@@ -1,0 +1,18 @@
+<mat-card class = "data-panel" appearance="outlined">
+  <mat-card-header>
+    <div style="width: 50em;">
+      <div style="padding-bottom: 0.5em">
+        <mat-card-title>{{ sessionNote.title }}</mat-card-title>
+        <mat-card-content style="padding: 0" class="content">
+          <p>{{"pages.appointments.note.data.description" | translate }}: {{ sessionNote.description }}</p>
+          <p>{{"pages.appointments.note.data.date" | translate }}: {{ formatDate(sessionNote.date) }}</p>
+        </mat-card-content>
+      </div>
+
+      <mat-card-actions style="padding: 0" >
+        <button mat-button color="primary" (click)="onEdit()">Edit</button>
+        <button mat-button color="warning" (click)="openDialog()">Delete</button>
+      </mat-card-actions>
+    </div>
+  </mat-card-header>
+</mat-card>

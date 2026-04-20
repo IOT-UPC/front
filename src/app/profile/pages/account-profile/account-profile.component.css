@@ -1,0 +1,66 @@
+/* Flex container for horizontal layout */
+.account-profile-page {
+  display: flex;
+  align-items: center; /* Vertically center the components */
+  gap: 20px; /* Adds space between components */
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+/* Ensure the child components don't take up full width */
+app-profile-description,
+app-profile-account-information {
+  flex: 1; /* Allow both components to take up equal space */
+  max-width: 45%; /* Limit the maximum width of each component to 45% */
+}
+
+/* Center content inside each component */
+.patient-card, .data-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+}
+
+/* Button Wrapper to Center the Button */
+.edit-button-wrapper {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Custom styling for the Material button */
+.custom-edit-button {
+  background-color: #0c1545; /* Navy blue background */
+  color: white; /* White text */
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 80px;
+  text-transform: uppercase;
+  border-radius: 0;
+  width: auto;
+  min-width: 200px;
+  text-align: center;
+}
+
+/* Hover Effect for Material Button */
+.custom-edit-button:hover {
+  background-color: #0b133f;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 768px) {
+  .account-profile-page {
+    flex-direction: column; /* Stack components in a single column */
+    align-items: center; /* Center components horizontally */
+  }
+
+  app-profile-description,
+  app-profile-account-information {
+    max-width: 100%; /* Full width for each component in a single column layout */
+  }
+
+  .custom-edit-button {
+    width: 100%; /* Full width button on smaller screens */
+    padding: 10px; /* Adjust padding for smaller screens */
+    max-width: 300px; /* Optional: Limit the max width */
+  }
+}

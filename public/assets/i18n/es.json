@@ -1,0 +1,336 @@
+{
+  "toolbar": {
+    "home": "Inicio",
+    "login": "Iniciar sesión",
+    "patient-management": "Gestión de pacientes",
+    "appointments": "Citas",
+    "mood-state": "Estado de ánimo",
+    "biological-functions": "Funciones biologicas",
+    "dashboard-analytics": "Mi Progreso",
+    "prescription": "Prescripcion",
+    "clinical-history": "Historia clinica",
+    "profile": "Perfil",
+    "logout": "Salir",
+    "Tasks": "Tareas"
+  },
+  "pages": {
+    "home": {
+      "title": "Bienvenido a PsyMed",
+      "subtitle": "Tu compañero de salud mental",
+      "description": "La aplicación es una herramienta diseñada para profesionales de la salud mental que facilita la gestión de citas, el registro de datos y el seguimiento de la historia clínica de sus pacientes. Con un sistema intuitivo, te permite organizar toda la información relevante en un solo lugar, mejorando la eficiencia y asegurando una atención personalizada y segura."
+    },
+    "login": {
+      "medic": {
+        "description": "Si eres un profesional de la salud mental y deseas gestionar a tus pacientes y acceder a tus herramientas, selecciona esta opción."
+      },
+      "patient": {
+        "description": "Si eres un paciente y deseas revisar tu historial médico, comunicarte con tu médico o programar una cita, selecciona esta opción."
+      },
+      "button": "Seleccionar"
+    },
+    "patient-management": {
+      "title": "Lista de pacientes",
+      "actions": {
+        "add-medication": {
+          "title": "Medicación",
+          "medication-name": "Nombre del medicamento",
+          "description": "Descripción",
+          "interval": "Intervalo",
+          "quantity": "Cantidad",
+          "start-date": "Fecha de inicio",
+          "end-date": "Fecha de finalización",
+          "save-button": "Guardar"
+        },
+        "dashboard-analytics": {
+          "filter": {
+            "title": "Filtros",
+            "year": "Año",
+            "month": "Mes",
+            "button": "Filtrar"
+          },
+          "bar-chart": {
+            "title": "Estadísticas Promedio de Funciones Biológicas",
+            "month-average": "Promedio mensual"
+          },
+          "pie-chart": {
+            "title": "Número total de estados de ánimo"
+          }
+        },
+        "appointment": {
+          "title": "Calendario de citas",
+          "input": {
+            "appointment-date": "Fecha de la cita",
+            "appointment-time": "Hora de la cita",
+            "session-time": "Duración de la sesión (horas)",
+            "add-button": "Agregar"
+          },
+          "data": {
+            "patient": "Paciente",
+            "therapy": "Terapia",
+            "notes": "Notas",
+            "tasks": "Tareas"
+          },
+          "error": {
+            "appointment-date-required": "La fecha de la cita es obligatoria",
+            "session-time-required": "El tiempo de la sesión es obligatorio y debe ser de al menos 1 hora"
+          }
+        },
+        "clinical-history": {
+          "main": {
+            "title": "Historia clínica",
+            "form": {
+              "patient-name": "Nombre del paciente",
+              "background": "Antecedentes",
+              "consultation-reason": "Motivo de consulta",
+              "symptoms": "Síntomas",
+              "created-at": "Creado el",
+              "buttons": {
+                "edit": "Editar",
+                "diagnostic": "Diagnóstico"
+              }
+            }
+          },
+          "diagnostic": {
+            "title": "Información diagnóstica",
+            "description": "Descripción",
+            "form": {
+              "name": "Nombre",
+              "description": "Descripción",
+              "created-at": "Creado el",
+              "updated-at": "Actualizado el",
+              "update-button": "Actualizar"
+            }
+          },
+          "edit": {
+            "title": "Historia clinica",
+            "description": "Descripción",
+            "form": {
+              "background": "Antecedentes",
+              "consultation-reason": "Motivo de consulta",
+              "symptoms": "Síntomas",
+              "date": "Fecha",
+              "save-button": "Guardar"
+            }
+          }
+        }
+
+      }
+    },
+    "appointments": {
+      "title": "Calendario de Citas",
+      "data": {
+        "patient": "Paciente:",
+        "therapy": "Terapia",
+        "notes": "Notas",
+        "tasks": "Tareas"
+      },
+      "tasks": {
+        "title": "Tareas",
+        "form": {
+          "form-title": "Nueva tarea",
+          "title": "Título",
+          "description": "Descripción",
+          "button": "Crear tarea",
+          "error": {
+            "title-required": "El título es obligatorio",
+            "description-required": "La descripción es obligatoria"
+          }
+        },
+        "data": {
+          "description": "Descripción",
+          "created-at": "Creado el",
+          "updated-at": "Actualizado el",
+          "toggle-status": "Cambiar estado",
+          "delete-button": "Eliminar tarea"
+        }
+      },
+      "note": {
+        "form": {
+          "form-title": "Nueva nota",
+          "title": "Titulo",
+          "description": "Descripción",
+          "button": "Crear nota",
+          "dialog": {
+            "button": "Eliminar nota",
+            "message": "¿Te gustaría eliminar esta nota?",
+            "yes": "Sí",
+            "no": "No"
+          }
+        },
+        "data": {
+          "description": "Descripción",
+          "date": "Fecha",
+          "button": "ELIMINAR"
+        }
+      }
+    },
+    "clinical-history": {
+      "title": "Historia clínica",
+      "description": "Descripción",
+      "form": {
+        "background": "Antecedentes",
+        "consultation-reason": "Motivo de consulta",
+        "symptoms": "Síntomas",
+        "date": "Fecha"
+      }
+    },
+
+    "profile": {
+      "title": "Información personal",
+      "dni": "DNI",
+      "phone": "Teléfono",
+      "email": "Correo electrónico",
+      "address": "Dirección",
+      "birthday": "Cumpleaños",
+      "edit-button": "Editar",
+      "input": {
+        "image": {
+          "preview": "Vista previa de la imagen de perfil",
+          "upload-message": "Clic para subir"
+        },
+        "first-name": "Nombre",
+        "last-name": "Apellido",
+        "email": "Correo electrónico",
+        "password": "Contraseña",
+        "phone": "Teléfono",
+        "address": "Dirección",
+        "dni": "DNI",
+        "birthday": "Fecha de nacimiento",
+        "description": "Descripción",
+        "save-button": "Guardar cambios",
+        "error": {
+          "first-name-required": "El nombre es obligatorio",
+          "last-name-required": "El apellido es obligatorio",
+          "email-required": "Se requiere un correo electrónico válido",
+          "password-required": "La contraseña es obligatoria",
+          "dni-required": "El DNI es obligatorio",
+          "birthday-required": "La fecha de nacimiento es obligatoria"
+        }
+      }
+    },
+    "mood-state": {
+      "title": "Formulario de estado de ánimo",
+      "description": "Selecciona tu estado de ánimo",
+      "error": {
+        "already-mood-recorded": "Ya has registrado un estado de ánimo para hoy.",
+        "unavailable-patient-id": "ID de paciente no disponible"
+      },
+      "success": {
+        "mood-recorded": "Tu estado de ánimo ha sido registrado exitosamente."
+      }
+    },
+    "biological-functions": {
+      "form-data": {
+        "hunger": "Hambre",
+        "hydration": "Hidratación",
+        "sleep": "Sueño",
+        "energy": "Energía",
+        "created-at": "Creado en",
+        "updated-at": "Actualizado en"
+      },
+      "button": "Enviar",
+      "success": {
+        "creation-success": "¡Funciones biológicas añadidas exitosamente!"
+      },
+      "error": {
+        "unavailable-patient-id": "ID de paciente no disponible",
+        "creation-failed": "Ya has registrado una entrada de funciones biológicas para hoy."
+      }
+
+    },
+    "prescription": {
+      "description": "Descripción",
+      "quantity": "Cantidad",
+      "start-date": "Fecha de inicio",
+      "end-date": "Fecha de finalización",
+      "interval": "Intervalo"
+    }
+  },
+  "sign-up": {
+    "title": "Bienvenido",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "placeholder": {
+      "username": "Ingrese su usuario",
+      "password": "Ingrese su contraseña"
+    },
+    "error": {
+      "usernameRequired": "El usuario es obligatorio",
+      "passwordRequired": "La contraseña es obligatoria"
+    },
+    "button": "Iniciar sesión",
+    "signup": "¿No tienes una cuenta aún?",
+    "signIn": "Regístrate",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "alert": {
+      "roleMismatch": "Se detectó un conflicto de roles. Te registraste como {{storedRole}}, pero esta cuenta pertenece a {{accountRole}}. Usa la cuenta correcta.",
+      "signInFailed": "La cuenta no existe o las credenciales no son válidas. Por favor, inténtalo de nuevo."
+    },
+    "register": "¿No tienes cuenta? Regístrate"
+  },
+  "forgot-password": {
+    "title": "Restablecer Contraseña",
+    "username": "Nombre de Usuario",
+    "newPassword": "Nueva Contraseña",
+    "confirmPassword": "Confirmar Contraseña",
+    "placeholder": {
+      "username": "Ingresa tu nombre de usuario",
+      "newPassword": "Ingresa tu nueva contraseña",
+      "confirmPassword": "Confirma tu nueva contraseña"
+    },
+    "error": {
+      "usernameRequired": "El nombre de usuario es obligatorio",
+      "passwordRequired": "La contraseña es obligatoria",
+      "confirmPasswordRequired": "Confirmar contraseña es obligatorio",
+      "passwordMismatch": "Las contraseñas no coinciden"
+    },
+    "button": "Restablecer Contraseña",
+    "backToSignUp": "Volver a Registrarse",
+    "alert": {
+      "success": "Contraseña actualizada exitosamente. Por favor, inicia sesión.",
+      "failure": "No se pudo restablecer la contraseña. Inténtalo de nuevo."
+    }
+  },
+  "register": {
+    "title": "Registro",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "street": "Calle",
+    "city": "Ciudad",
+    "country": "País",
+    "email": "Correo Electrónico",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "placeholder": {
+      "firstName": "Ingresa tu nombre",
+      "lastName": "Ingresa tu apellido",
+      "street": "Ingresa tu calle",
+      "city": "Ingresa tu ciudad",
+      "country": "Ingresa tu país",
+      "email": "Ingresa tu correo electrónico",
+      "username": "Ingresa tu usuario",
+      "password": "Ingresa tu contraseña"
+    },
+    "error": {
+      "firstNameRequired": "El nombre es obligatorio",
+      "lastNameRequired": "El apellido es obligatorio",
+      "streetRequired": "La calle es obligatoria",
+      "cityRequired": "La ciudad es obligatoria",
+      "countryRequired": "El país es obligatorio",
+      "emailRequired": "El correo electrónico es obligatorio",
+      "emailInvalid": "Por favor ingresa un correo electrónico válido",
+      "usernameRequired": "El usuario es obligatorio",
+      "passwordRequired": "La contraseña es obligatoria"
+    },
+    "button": "Registrarse",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "backToLogin": "Volver al inicio de sesión",
+    "alert": {
+      "invalidEmail": "Por favor, introduce un correo electrónico válido en el formato: texto@texto",
+      "shortPassword": "La contraseña debe tener al menos 8 caracteres.",
+      "duplicateAccount": "El correo o usuario ya está en uso. Por favor intenta con otro.",
+      "registerFailed": "El registro falló. Por favor, inténtalo de nuevo."
+    }
+  }
+
+}

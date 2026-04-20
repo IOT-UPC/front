@@ -1,0 +1,48 @@
+<mat-card class="chart-card">
+  <mat-card-header>
+    <mat-card-title>Biological Functions - Weekly View</mat-card-title>
+  </mat-card-header>
+  
+  <mat-card-content>
+    <mat-form-field appearance="fill" class="week-selector">
+      <mat-label>Select Week</mat-label>
+      <mat-select [(ngModel)]="selectedWeekIndex" (selectionChange)="onWeekChange()">
+        <mat-option *ngFor="let week of weeks; let i = index" [value]="i">
+          {{ week.label }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <div id="chart">
+      <apx-chart
+        [series]="chartOptions.series"
+        [chart]="chartOptions.chart"
+        [xaxis]="chartOptions.xaxis"
+        [yaxis]="chartOptions.yaxis"
+        [title]="chartOptions.title"
+        [legend]="chartOptions.legend"
+        [dataLabels]="chartOptions.dataLabels"
+      ></apx-chart>
+    </div>
+
+    <div class="chart-legend">
+      <div class="legend-item">
+        <span class="legend-color" style="background-color: #FF5733;"></span>
+        <span>Hunger: How hungry you felt</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-color" style="background-color: #33C1FF;"></span>
+        <span>Hydration: How well hydrated you felt</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-color" style="background-color: #9D33FF;"></span>
+        <span>Sleep: Quality of sleep</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-color" style="background-color: #FFD133;"></span>
+        <span>Energy: Energy levels throughout the day</span>
+      </div>
+    </div>
+  </mat-card-content>
+</mat-card>
+

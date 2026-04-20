@@ -1,0 +1,139 @@
+/* Main content container styling */
+.main-content {
+  padding: 20px;
+}
+
+/* Header styling */
+.header {
+  background-color: #10294c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* Container for session cards */
+.card-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #C2F2ED;
+}
+
+/* Styling for individual session cards */
+.session-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #308C83;
+  padding: 15px;
+  border-radius: 10px;
+  color: white;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Action buttons styling */
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  min-width: 100px;
+}
+
+/* Common styling for appointment, patient, and professional details */
+.appointment-details, .professional-details {
+  flex: 1;
+  text-align: left;
+}
+
+/* Wrapper for the content: default side-by-side, stacks vertically on smaller screens */
+.content-wrapper {
+  display: flex;
+  flex-direction: row; /* Default to row layout */
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Appointment list takes up 70% of the width */
+.appointment-list {
+  flex: 2;
+}
+
+/* Appointment form takes up 30% of the width */
+.appointment-form {
+  flex: 1;
+}
+
+/* Responsive styling for medium screens */
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column; /* Stack list and form vertically on medium screens */
+    gap: 20px;
+  }
+
+  .appointment-list,
+  .appointment-form {
+    width: 100%; /* Each component takes full width */
+    max-width: none; /* Remove any max-width constraints */
+  }
+}
+
+/* Styling for buttons and other elements */
+.notes-button button {
+  background-color: #10BEAE;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.notes-button button:hover {
+  background-color: #0ea299;
+}
+
+.date, .time {
+  margin: 0;
+}
+/* Main button styling */
+.notes-button button {
+  background-color: #10BEAE;
+  color: white;
+  border-radius: 5px;
+  padding: 8px 12px;          /* Base padding for default size */
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;            /* Default font size */
+  margin: 5px;                /* Add spacing between buttons */
+}
+
+.notes-button button:hover {
+  background-color: #0ea299;  /* Darker color on hover */
+}
+
+/* Responsive adjustments for buttons on medium screens */
+@media (max-width: 768px) {
+  .notes-button button {
+    padding: 6px 10px;        /* Reduce padding for smaller screens */
+    font-size: 0.875rem;      /* Reduce font size for better fit */
+    width: 100%;              /* Full-width buttons for easier access */
+    max-width: 200px;         /* Limit max width */
+    margin: 5px 0;            /* Stack buttons with vertical spacing */
+  }
+}
+
+/* Responsive adjustments for very small screens */
+@media (max-width: 480px) {
+  .notes-button button {
+    padding: 1px 1px;         /* Further reduce padding */
+    font-size: 0.75rem;       /* Smaller font size for mobile devices */
+    width: 100%;              /* Full width to make buttons easier to tap */
+    margin: 5px 0;            /* Vertical spacing */
+    min-width: auto;
+  }
+}
