@@ -1,0 +1,15 @@
+
+export class AuthService {
+  private isLoggedIn = false;
+  login(credentials: any) {
+    console.log('Logging in...', credentials);
+    this.isLoggedIn = true;
+  }
+  logout() {
+    this.isLoggedIn = false;
+  }
+  getStatus() {
+    return this.isLoggedIn;
+  }
+}
+
