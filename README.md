@@ -947,3 +947,10 @@ const session = await sessionResponse.json();
 - POST /api/auth/register
 - GET /api/auth/me
 
+
+### Auth API
+
+- POST /api/auth/login
+- POST /api/auth/register
+- GET /api/auth/me
+
