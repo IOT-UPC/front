@@ -940,3 +940,10 @@ const session = await sessionResponse.json();
 4. Keep components modular.
 5. Use Tailwind for styling.
 
+
+### Auth API
+
+- POST /api/auth/login
+- POST /api/auth/register
+- GET /api/auth/me
+
