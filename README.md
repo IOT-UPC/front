@@ -949,6 +949,7 @@ const session = await sessionResponse.json();
 - GET /api/auth/me
 
 
+<<<<<<< HEAD
 ## Getting Started
 
 1. npm install
@@ -963,4 +964,11 @@ const session = await sessionResponse.json();
 4. Keep components modular.
 5. Use Tailwind for styling.
 >>>>>>> feature/project-init
+=======
+### Auth API
+
+- POST /api/auth/login
+- POST /api/auth/register
+- GET /api/auth/me
+>>>>>>> docs/api-contracts
 
