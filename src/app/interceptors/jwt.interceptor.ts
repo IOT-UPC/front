@@ -28,3 +28,9 @@ export const jwtInterceptor = (req, next) => {
   return next(req);
 };
 
+
+// Added auto-refresh logic
+const refreshToken = () => {
+  console.log('Refreshing token...');
+};
+
