@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 export const jwtInterceptor = (req, next) => {
   const token = localStorage.getItem('token');
   if (token) {
@@ -8,5 +9,10 @@ export const jwtInterceptor = (req, next) => {
     return next(cloned);
   }
   return next(req);
+=======
+// Added auto-refresh logic
+const refreshToken = () => {
+  console.log('Refreshing token...');
+>>>>>>> fix/token-refresh
 };
 
