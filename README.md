@@ -972,3 +972,10 @@ const session = await sessionResponse.json();
 - GET /api/auth/me
 >>>>>>> docs/api-contracts
 
+
+## Getting Started
+
+1. npm install
+2. npm start
+3. Visit localhost:4200
+
