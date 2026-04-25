@@ -980,18 +980,9 @@ const session = await sessionResponse.json();
 3. Visit localhost:4200
 
 
-## Project Guidelines
+## Getting Started
 
-1. Follow naming conventions.
-2. Write unit tests for all services.
-3. Document API endpoints.
-4. Keep components modular.
-5. Use Tailwind for styling.
-
-
-### Auth API
-
-- POST /api/auth/login
-- POST /api/auth/register
-- GET /api/auth/me
+1. npm install
+2. npm start
+3. Visit localhost:4200
 
