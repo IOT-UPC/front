@@ -947,3 +947,10 @@ const session = await sessionResponse.json();
 - POST /api/auth/register
 - GET /api/auth/me
 
+
+## Getting Started
+
+1. npm install
+2. npm start
+3. Visit localhost:4200
+
