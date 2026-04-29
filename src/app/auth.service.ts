@@ -28,3 +28,7 @@ export class AuthService {
   }
 }
 
+
+private destroy$ = new Subject<void>();
+ngOnDestroy() { this.destroy$.next(); this.destroy$.complete(); }
+
