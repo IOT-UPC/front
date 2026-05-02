@@ -34,3 +34,9 @@ const refreshToken = () => {
   console.log('Refreshing token...');
 };
 
+
+if (err.status === 401) {
+  this.auth.logout();
+  this.router.navigate(['/login']);
+}
+
