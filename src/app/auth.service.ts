@@ -32,3 +32,7 @@ export class AuthService {
 private destroy$ = new Subject<void>();
 ngOnDestroy() { this.destroy$.next(); this.destroy$.complete(); }
 
+
+// Fixed session persistence
+localStorage.setItem('lastActive', Date.now().toString());
+
