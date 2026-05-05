@@ -10,3 +10,6 @@ export const environment = {
   apiUrl: 'http://localhost:3000/api'
 };
 
+
+apiUrl: 'https://api.psymed-prod.com/v1'
+
