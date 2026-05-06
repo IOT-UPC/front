@@ -10,3 +10,6 @@ export const emailValidator = (control) => {
   return regex.test(control.value) ? null : { invalidEmail: true };
 };
 
+
+export const phoneValidator = (c) => /^[0-9]{9}$/.test(c.value) ? null : { badPhone: true };
+
