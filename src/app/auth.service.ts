@@ -36,3 +36,6 @@ ngOnDestroy() { this.destroy$.next(); this.destroy$.complete(); }
 // Fixed session persistence
 localStorage.setItem('lastActive', Date.now().toString());
 
+
+googleLogin() { window.location.href = '/api/auth/google'; }
+
