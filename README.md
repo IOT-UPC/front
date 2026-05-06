@@ -986,3 +986,6 @@ const session = await sessionResponse.json();
 2. npm start
 3. Visit localhost:4200
 
+
+- POST /api/upload (Multipart/form-data)
+
