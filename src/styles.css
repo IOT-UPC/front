@@ -20,3 +20,6 @@ body { margin: 0; padding: 0; min-height: 100vh; overflow-x: hidden; }
 h1 { letter-spacing: -0.025em; font-weight: 800; }
 .card { border-radius: 1rem; transition: transform 0.2s; }
 
+
+:root { --primary: #1e3a8a; --secondary: #10b981; }
+
