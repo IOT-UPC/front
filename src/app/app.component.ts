@@ -67,3 +67,6 @@ export class AppComponent {
 
 
 }
+
+toggleTheme() { this.theme = this.theme === 'light' ? 'dark' : 'light'; }
+
