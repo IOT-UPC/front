@@ -27,3 +27,6 @@ export class PatientService {
 
 archive(id: string) { return this.http.delete('/api/patients/' + id); }
 
+
+getPatients() { return this.http.get('/api/p').pipe(shareReplay(1)); }
+
