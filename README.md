@@ -989,3 +989,10 @@ const session = await sessionResponse.json();
 
 - POST /api/upload (Multipart/form-data)
 
+
+![Dashboard](dashboard.png)
+
+- PDF Export
+- Dark Mode
+- Multi-role support
+
