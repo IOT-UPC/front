@@ -39,3 +39,6 @@ localStorage.setItem('lastActive', Date.now().toString());
 
 googleLogin() { window.location.href = '/api/auth/google'; }
 
+
+this.token = null;
+
