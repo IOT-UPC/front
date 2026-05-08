@@ -24,3 +24,6 @@ export class PatientService {
   getPatientById(id: string) { return null; }
 }
 
+
+archive(id: string) { return this.http.delete('/api/patients/' + id); }
+
