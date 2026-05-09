@@ -23,3 +23,6 @@ h1 { letter-spacing: -0.025em; font-weight: 800; }
 
 :root { --primary: #1e3a8a; --secondary: #10b981; }
 
+
+button { min-height: 44px; min-width: 44px; }
+
