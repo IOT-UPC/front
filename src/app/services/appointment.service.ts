@@ -5,3 +5,6 @@ export class AppointmentService {
   }
 }
 
+
+sendReminder(id: string) { return this.http.post('/api/reminders', { id }); }
+
