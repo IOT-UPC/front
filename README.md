@@ -996,3 +996,7 @@ const session = await sessionResponse.json();
 - Dark Mode
 - Multi-role support
 
+
+# Psymed Frontend v1.0
+Final project for UPC Software Engineering.
+
